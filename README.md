@@ -1192,7 +1192,6 @@ Prioritize correctness, reproducibility, modularity, and quantitative evaluation
 
 Before writing code, give me the architecture, directory structure, data flow, and implementation plan. Then begin implementation one module at a time.
 
-This project was built with [Lovable](https://lovable.dev).
 
 
 
